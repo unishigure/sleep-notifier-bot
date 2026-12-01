@@ -1,5 +1,3 @@
-import { schedule } from "node-cron";
-
 import {
   startDinner,
   startLunch,
@@ -9,13 +7,13 @@ import {
   warnMorning,
 } from "./mealNotify.js";
 
-console.log("Start node-cron");
+console.log("Start Bun.cron");
 
-schedule("0 0 4 * * *", () => startMorning());
-schedule("0 30 11 * * *", () => warnMorning());
+Bun.cron("0 4 * * *", () => startMorning());
+Bun.cron("30 11 * * *", () => warnMorning());
 
-schedule("0 0 12 * * *", () => startLunch());
-schedule("0 30 17 * * *", () => warnLunch());
+Bun.cron("0 12 * * *", () => startLunch());
+Bun.cron("30 17 * * *", () => warnLunch());
 
-schedule("0 0 18 * * *", () => startDinner());
-schedule("0 30 3 * * *", () => warnDinner());
+Bun.cron("0 18 * * *", () => startDinner());
+Bun.cron("30 3 * * *", () => warnDinner());
