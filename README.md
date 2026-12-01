@@ -7,7 +7,7 @@ Note sleep notification to Misskey :bell:
 1. Edit `.env` file
 
    ```ps
-   cp .env.sample .env
+   cp .env.example .env
    ```
 
 2. Build Docker Container
