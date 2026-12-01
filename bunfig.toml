@@ -1,0 +1,4 @@
+[fmt]
+sortPackageJson = true
+sortImports = true
+sortTailwindcss = true

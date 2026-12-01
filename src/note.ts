@@ -8,7 +8,7 @@ function fixLineBreak(text: string) {
 
 export default async function note(
   text: string,
-  visibility: string = "specified"
+  visibility: string = "specified",
 ) {
   console.log(`Text: ${fixLineBreak(text)}`);
 
@@ -23,12 +23,12 @@ export default async function note(
   } else if (instance === null) {
     console.error(
       "Missing instance.\n" +
-        "Set instance={Your Misskey Instance. e.g. https://example.com}"
+        "Set instance={Your Misskey Instance. e.g. https://example.com}",
     );
     return;
   }
 
-  let url = new URL("https://example.org/");
+  let url: URL;
   try {
     url = new URL("/api/notes/create", instance);
   } catch (error) {
@@ -53,7 +53,7 @@ export default async function note(
   if (!response.ok) {
     console.error(
       `${response.status} : ${response.statusText}\n` +
-        `Instance: ${instance}, Visibility: ${visibility}`
+        `Instance: ${instance}, Visibility: ${visibility}`,
     );
   } else {
     console.log("Note Success.");
