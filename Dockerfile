@@ -1,4 +1,4 @@
-FROM oven/bun:1.1.0-slim
+FROM oven/bun:1.4.5-slim
 
 ARG USERNAME="ps-notifier"
 RUN useradd -m "$USERNAME"
@@ -6,7 +6,7 @@ WORKDIR /home/$USERNAME/sleep-notifier-bot
 
 COPY ./src ./src
 COPY ./package.json ./
-COPY ./bun.lockb ./
+COPY ./bun.lock ./
 RUN chown "$USERNAME":"$USERNAME" ./
 
 RUN bun install
