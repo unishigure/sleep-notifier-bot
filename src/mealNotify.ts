@@ -24,25 +24,25 @@ const dinnerEdMsg = process.env.DINNER_END
   : "End Dinner soon";
 
 export function startMorning() {
-  note(morningStMsg, visibility);
+  return note(morningStMsg, visibility);
 }
 
 export function warnMorning() {
-  note(morningEdMsg, visibility);
+  return note(morningEdMsg, visibility);
 }
 
 export function startLunch() {
-  note(lunchStMsg, visibility);
+  return note(lunchStMsg, visibility);
 }
 
 export function warnLunch() {
-  note(lunchEdMsg, visibility);
+  return note(lunchEdMsg, visibility);
 }
 
 export function startDinner() {
-  note(dinnerStMsg, visibility);
+  return note(dinnerStMsg, visibility);
 }
 
 export function warnDinner() {
-  note(dinnerEdMsg, visibility);
+  return note(dinnerEdMsg, visibility);
 }
