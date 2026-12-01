@@ -13,7 +13,7 @@ Note sleep notification to Misskey :bell:
 2. Build Docker Container
 
    ```ps
-   docker-compose up -d
+   docker compose up -d
    ```
 
 ### Optional
