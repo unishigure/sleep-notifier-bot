@@ -1,7 +1,5 @@
-import os from "node:os";
-
 function fixLineBreak(text: string) {
-  return text.replace("\\n", os.EOL);
+  return text.replace("\\n", "\n");
 }
 
 export default async function note(
