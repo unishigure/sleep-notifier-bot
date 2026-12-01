@@ -1,7 +1,5 @@
 import os from "node:os";
 
-import "dotenv/config";
-
 function fixLineBreak(text: string) {
   return text.replace("\\n", os.EOL);
 }

@@ -1,5 +1,3 @@
-import "dotenv/config";
-
 import note from "./note.js";
 
 const visibility = process.env.MEAL_VISIBLE
