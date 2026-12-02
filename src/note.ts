@@ -1,5 +1,5 @@
 function fixLineBreak(text: string) {
-  return text.replace("\\n", "\n");
+  return text.replaceAll("\\n", "\n");
 }
 
 export default async function note(
